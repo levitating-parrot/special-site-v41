@@ -1,0 +1,161 @@
+サイト移転掲示
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ウェブサイト移転のお知らせ</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#111111; --muted:#666666; --line:#e5e5e5; --soft:#f7f7f7;
+    --accent:#1d4ed8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0a0a0a; --fg:#f5f5f5; --muted:#a3a3a3; --line:#2a2a2a; --soft:#141414;
+      --accent:#60a5fa;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0a0a0a; --fg:#f5f5f5; --muted:#a3a3a3; --line:#2a2a2a; --soft:#141414;
+    --accent:#60a5fa;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh; background:var(--bg); color:var(--fg);
+    font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",system-ui,sans-serif;
+    line-height:1.7; display:flex; flex-direction:column;
+  }
+  header{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 20px; border-bottom:1px solid var(--line);
+  }
+  .brand{font-size:13px; font-weight:700; letter-spacing:.14em}
+  .lang-btn{
+    font:inherit; font-size:12px; cursor:pointer; color:var(--fg);
+    background:none; border:1px solid var(--line); padding:4px 10px;
+  }
+  main{flex:1; display:flex; align-items:center; justify-content:center; padding:32px 16px}
+  .wrap{width:100%; max-width:480px}
+  .label{font-size:12px; letter-spacing:.14em; color:var(--muted); margin:0 0 10px}
+  h1{font-size:22px; font-weight:700; margin:0 0 16px; letter-spacing:.02em}
+  .lead{margin:0 0 24px; font-size:14px; color:var(--muted)}
+  dl{margin:0 0 24px; border-top:1px solid var(--line)}
+  .row{display:grid; grid-template-columns:96px 1fr; gap:12px; padding:12px 0; border-bottom:1px solid var(--line); font-size:14px}
+  dt{color:var(--muted)}
+  dd{margin:0; word-break:break-all}
+  .url{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:13px}
+  .cta{
+    display:block; text-align:center; text-decoration:none; font-weight:700; font-size:15px;
+    color:var(--bg); background:var(--fg); padding:14px 20px;
+  }
+  .cta{display:flex; align-items:center; justify-content:center; gap:8px}
+  .cta .arrow{display:inline-block; transition:transform .2s ease}
+  .cta:hover{opacity:.85}
+  .cta:hover .arrow{transform:translate(2px,-2px)}
+  .url-link{color:var(--accent); text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px}
+  .url-link .ext{margin-left:4px; font-family:inherit}
+  .hint{margin:10px 0 0; text-align:center; font-size:12px; color:var(--muted)}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  [hidden]{display:none !important}
+  footer{padding:14px 20px; border-top:1px solid var(--line); font-size:11px; color:var(--muted); text-align:center}
+  @media (max-width:480px){
+    h1{font-size:20px}
+    .row{grid-template-columns:1fr; gap:2px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">NOTICE</div>
+  <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language">English</button>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="label">
+      <span data-lang="ja">お知らせ</span><span data-lang="en" hidden>NOTICE</span>
+    </p>
+    <h1>
+      <span data-lang="ja">ウェブサイト移転のお知らせ</span>
+      <span data-lang="en" hidden>Notice of Website Relocation</span>
+    </h1>
+    <p class="lead">
+      <span data-lang="ja">平素より格別のご高配を賜り、厚く御礼申し上げます。このたび、旧サイトを閉鎖し、下記の新しいURLへ移転いたしました。</span>
+      <span data-lang="en" hidden>Thank you for your continued support. This website has been closed and relocated to the address below.</span>
+    </p>
+
+    <dl>
+      <div class="row">
+        <dt><span data-lang="ja">新URL</span><span data-lang="en" hidden>New URL</span></dt>
+        <dd class="url"><a class="url-link" href="https://special-site-v41.pages.dev/" target="_blank" rel="noopener noreferrer">https://special-site-v41.pages.dev/<span class="ext" aria-hidden="true">↗</span></a></dd>
+      </div>
+      <div class="row">
+        <dt><span data-lang="ja">移転日</span><span data-lang="en" hidden>Effective</span></dt>
+        <dd>
+          <span data-lang="ja">2026年12月13日</span>
+          <span data-lang="en" hidden>December 13, 2026</span>
+        </dd>
+      </div>
+      <div class="row">
+        <dt><span data-lang="ja">移転理由</span><span data-lang="en" hidden>Reason</span></dt>
+        <dd>
+          <span data-lang="ja">昨今のサイバー攻撃および不正アクセスの件数増加を踏まえ、セキュリティ強化のため移転いたしました。</span>
+          <span data-lang="en" hidden>In light of the recent rise in cyberattacks and unauthorized access, this relocation was undertaken to strengthen security.</span>
+        </dd>
+      </div>
+      <div class="row">
+        <dt><span data-lang="ja">ご注意</span><span data-lang="en" hidden>Note</span></dt>
+        <dd>
+          <span data-lang="ja">旧URLは利用できません。ブックマークとリンクの変更をお願いいたします。</span>
+          <span data-lang="en" hidden>The former address is no longer available. Please update your bookmarks and links.</span>
+        </dd>
+      </div>
+    </dl>
+
+    <a class="cta" href="https://special-site-v41.pages.dev/" target="_blank" rel="noopener noreferrer">
+      <span data-lang="ja">新サイトへ移動する</span><span data-lang="en" hidden>Go to the New Site</span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <p class="hint">
+      <span data-lang="ja">新しいタブで新サイトが開きます</span>
+      <span data-lang="en" hidden>The new site opens in a new tab</span>
+    </p>
+  </div>
+</main>
+
+<footer>&copy; 2026 NOTICE</footer>
+
+<script>
+(function(){
+  var KEY = 'site_lang';
+  var btn = document.getElementById('lang-toggle');
+
+  function apply(lang){
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-lang]').forEach(function(el){
+      el.hidden = el.getAttribute('data-lang') !== lang;
+    });
+    btn.textContent = lang === 'ja' ? 'English' : '日本語';
+    document.title = lang === 'ja' ? 'ウェブサイト移転のお知らせ' : 'Notice of Website Relocation';
+  }
+
+  var lang = 'ja';
+  try{
+    var saved = localStorage.getItem(KEY);
+    if(saved === 'ja' || saved === 'en') lang = saved;
+  }catch(e){}
+  apply(lang);
+
+  btn.addEventListener('click', function(){
+    lang = (lang === 'ja') ? 'en' : 'ja';
+    apply(lang);
+    try{ localStorage.setItem(KEY, lang); }catch(e){}
+  });
+})();
+</script>
+
+</body>
+</html>
